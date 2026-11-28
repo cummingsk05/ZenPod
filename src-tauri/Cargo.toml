@@ -23,7 +23,7 @@ zenpod-app = { path = "../crates/zenpod-app" }
 tauri-plugin-updater = "2"
 tauri-plugin-process = "2"
 # 先行版の確認でリリースの一覧 (GitHub API) を読む (ipod-core と同じ版)
-ureq = { version = "3.4.2", features = ["json"] }
+ureq = { version = "3.5.2", features = ["json"] }
 # OS の言語 (画面が起動する前のダイアログの言語)
 sys-locale = "0.3"
 # ログ (logging.rs。ipod-core と同じ版)

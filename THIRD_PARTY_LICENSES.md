@@ -6035,7 +6035,7 @@ authorization of the copyright holder.
 
 ---
 
-- **ureq** 3.4.2 (MIT OR Apache-2.0; used under MIT) — https://github.com/algesten/ureq
+- **ureq** 3.5.2 (MIT OR Apache-2.0; used under MIT) — https://github.com/algesten/ureq
 
 ```text
 MIT License
@@ -6063,7 +6063,7 @@ SOFTWARE.
 
 ---
 
-- **ureq-proto** 0.6.4 (MIT OR Apache-2.0; used under MIT) — https://github.com/algesten/ureq-proto
+- **ureq-proto** 0.7.1 (MIT OR Apache-2.0; used under MIT) — https://github.com/algesten/ureq-proto
 
 ```text
 Copyright 2022 Martin Algesten
@@ -6277,7 +6277,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ---
 
 - **webpki-root-certs** 1.0.9 (CDLA-Permissive-2.0) — https://github.com/rustls/webpki-roots
-- **webpki-roots** 1.0.9 (CDLA-Permissive-2.0) — https://github.com/rustls/webpki-roots
+- **webpki-roots** 1.0.12 (CDLA-Permissive-2.0) — https://github.com/rustls/webpki-roots
 
 ```text
 # Community Data License Agreement - Permissive - Version 2.0
